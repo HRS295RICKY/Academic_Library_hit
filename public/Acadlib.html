@@ -1,0 +1,815 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Academic Library</title>
+  <meta name="description" content="Curated academic resources by subject for our college." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./Acadlib.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <header class="app-header container">
+    <div class="branding">
+      <div class="logo" aria-hidden="true">📚</div>
+      <div>
+        <h1>Academic Library</h1>
+        <p class="subtitle">Curated links to courses, notes, and references</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" class="btn" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+      <a class="btn primary" href="#" id="openFavorites" title="View favorites">★ Favorites</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar" aria-label="Search and Filters">
+      <div class="search-group">
+        <label for="search" class="visually-hidden">Search</label>
+        <input type="search" id="search" placeholder="Search subjects, topics, or links..." autocomplete="off" />
+      </div>
+      <div class="filters">
+        <select id="semesterFilter" aria-label="Filter by semester">
+          <option value="">All Semesters</option>
+          <option value="sem1">Semester 1</option>
+          <option value="sem2">Semester 2</option>
+          <option value="sem3">Semester 3</option>
+          <option value="sem4">Semester 4</option>
+          <option value="sem5">Semester 5</option>
+          <option value="sem6">Semester 6</option>
+          <option value="sem7">Semester 7</option>
+          <option value="sem8">Semester 8</option>
+        </select>
+        <select id="typeFilter" aria-label="Filter by type">
+          <option value="">All Types</option>
+          <option value="course">Course</option>
+          <option value="notes">Notes</option>
+          <option value="book">Book</option>
+          <option value="reference">Reference</option>
+          <option value="video">Video</option>
+          <option value="tool">Tool</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="syllabus" class="container" aria-label="MAKAUT Syllabus – All Semesters">
+      <h2>MAKAUT Syllabus – All Semesters</h2>
+
+      <div class="semester">
+        <div class="subjects">
+          <article class="subject" data-subject="sem1" data-semester="sem1" data-tags="syllabus sem1 first year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem1">
+                <h2>Semester 1</h2>
+                <div class="tags"><span class="tag">Sem 1</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 1">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem1" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: B.Tech 1st Year Curriculum (Common)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="maths-1" data-type="video">Video Ref: Maths I (Bhagwan Singh Vishwakarma)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="physics" data-type="video">Video Ref: Engineering Physics (Sanjiv)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="bee" data-type="video">Video Ref: Basic Electrical Engineering</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem2" data-semester="sem2" data-tags="syllabus sem2 first year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem2">
+                <h2>Semester 2</h2>
+                <div class="tags"><span class="tag">Sem 2</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 2">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem2" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: B.Tech 1st Year Curriculum (Common)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="pps-c" data-type="video">Video Ref: Programming in C (Bro Code)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="basic-electronics" data-type="video">Video Ref: Basic Electronics</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="#" data-scroll-to-subject="chemistry" data-type="video">Video Ref: Engineering Chemistry</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem3" data-semester="sem3" data-tags="syllabus sem3 second year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem3">
+                <h2>Semester 3</h2>
+                <div class="tags"><span class="tag">Sem 3</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 3">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem3" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLyqSpQzTE6M8w0m2g2P-5Z0y7n1H1p8G_" target="_blank" rel="noopener" data-type="video">Video Ref: Circuit Theory / Network Analysis</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLX2gX-ftPVXU3Y2mWz1rQ2w2kTh9s1l3J" target="_blank" rel="noopener" data-type="video">Video Ref: Signals and Systems (EE)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem4" data-semester="sem4" data-tags="syllabus sem4 second year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem4">
+                <h2>Semester 4</h2>
+                <div class="tags"><span class="tag">Sem 4</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 4">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem4" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLs5RHUzhi68L6QpI5Vw4_2Q3x4Qkmu2yL" target="_blank" rel="noopener" data-type="video">Video Ref: Electrical Machines I</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaK1k0T3T8Jk3m2p1lQ8m3yF" target="_blank" rel="noopener" data-type="video">Video Ref: Electromagnetic Fields (EMFT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem5" data-semester="sem5" data-tags="syllabus sem5 third year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem5">
+                <h2>Semester 5</h2>
+                <div class="tags"><span class="tag">Sem 5</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 5">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem5" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL2BE8D4C14A7E3FD6" target="_blank" rel="noopener" data-type="video">Video Ref: Power Systems I</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaL9m3W2l1mC2QmSgZ5r7c3Q" target="_blank" rel="noopener" data-type="video">Video Ref: Control Systems</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLgPwP8u3sr8jD1v3g9v1z5qkG5UuFJcIl" target="_blank" rel="noopener" data-type="video">Video Ref: Electrical Measurements & Instrumentation</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem6" data-semester="sem6" data-tags="syllabus sem6 third year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem6">
+                <h2>Semester 6</h2>
+                <div class="tags"><span class="tag">Sem 6</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 6">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem6" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLs5RHUzhi68Lw4SkV0wzF0clq1N2pD5sG" target="_blank" rel="noopener" data-type="video">Video Ref: Power Electronics</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaI3f6v6r2yGQ1wA1m8p1c2D" target="_blank" rel="noopener" data-type="video">Video Ref: Electric Drives</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem7" data-semester="sem7" data-tags="syllabus sem7 final year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem7">
+                <h2>Semester 7</h2>
+                <div class="tags"><span class="tag">Sem 7</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 7">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem7" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLU2OcwpQkYCzLwGm9r8u0k8o9tH1oW8rY" target="_blank" rel="noopener" data-type="video">Video Ref: High Voltage Engineering</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaL8b8eZp2eZx4o3SgN1v2fK" target="_blank" rel="noopener" data-type="video">Video Ref: Power System Protection</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="subject" data-subject="sem8" data-semester="sem8" data-tags="syllabus sem8 final year">
+            <header class="subject-header">
+              <button class="subject-toggle" aria-expanded="false" aria-controls="panel-sem8">
+                <h2>Semester 8</h2>
+                <div class="tags"><span class="tag">Sem 8</span></div>
+              </button>
+              <div class="subject-actions">
+                <button class="btn icon favorite-subject" title="Favorite semester" aria-label="Favorite Semester 8">☆</button>
+              </div>
+            </header>
+            <div class="subject-panel" id="panel-sem8" hidden>
+              <ul class="links">
+                <li>
+                  <a href="https://makautwb.ac.in/page.php?id=195" target="_blank" rel="noopener" data-type="reference">Official: Syllabus & Curriculum (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.makautwb.ac.in/syllabus/EE%20Syllabus-18.6.19.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF: Electrical Engineering (MAKAUT)</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PLs5RHUzhi68Lk6y5mN8w8k3pE3Qe9fU0D" target="_blank" rel="noopener" data-type="video">Video Ref: Renewable Energy Systems</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaKM2y0bVYl9Wk0u2v7mH8gN" target="_blank" rel="noopener" data-type="video">Video Ref: Smart Grid / Emerging Topics</a>
+                  <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjects" class="subjects" aria-label="Subjects list">
+      <!-- Example subjects you can duplicate and edit by hand -->
+
+      <article class="subject" data-subject="maths-1" data-semester="sem1" data-tags="math calculus linear">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-maths-1">
+            <h2>Mathematics I</h2>
+            <div class="tags">
+              <span class="tag">Sem 1</span>
+              <span class="tag">Math</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Mathematics I">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-maths-1" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLi4IEW33n1TEO3IkUYBvpMth-1zHjpRzv" target="_blank" rel="noopener" data-type="video">Playlist: Vector Calculus (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLrH3WsIo1Z0CRGQ_o3CdodoeC40M9o91d" target="_blank" rel="noopener" data-type="video">Playlist: Matrix & Algebra (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF (Common): Maths I topics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=pAb1autRHGA" target="_blank" rel="noopener" data-type="video">Topic: Partial Differentiation (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=l8M2cEZ_AeM" target="_blank" rel="noopener" data-type="video">Topic: Double Integration (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=GyT-SdFtqq4" target="_blank" rel="noopener" data-type="video">Topic: Eigen Values & Vectors (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://menso88.weebly.com/uploads/1/7/5/8/17586891/textbook_og_engineering_matematics.pdf" target="_blank" rel="noopener" data-type="book">Book: Textbook of Engineering Mathematics I</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="physics" data-semester="sem1" data-tags="physics mechanics waves optics">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-physics">
+            <h2>Physics</h2>
+            <div class="tags">
+              <span class="tag">Sem 1</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Physics">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-physics" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.youtube.com/c/EngineeringPhysicsbySanjiv/playlists" target="_blank" rel="noopener" data-type="video">Playlist: Engineering Physics by Sanjiv</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://nptel.ac.in/courses/115/106/115106119/" target="_blank" rel="noopener" data-type="course">Course: NPTEL Physics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF (Common): Physics topics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=Z0oYdZx-2jM&list=PLLy_2iUCG87C1_gTHD5p6AMK-M0RlLnQ9" target="_blank" rel="noopener" data-type="video">Topic: Mechanics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=r1o2q1p9tqk&list=PLLy_2iUCG87C1_gTHD5p6AMK-M0RlLnQ9" target="_blank" rel="noopener" data-type="video">Topic: Waves & Oscillations</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=v2o1QjwXxvE&list=PLLy_2iUCG87C1_gTHD5p6AMK-M0RlLnQ9" target="_blank" rel="noopener" data-type="video">Topic: Optics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://nptel.ac.in/courses/122103011" target="_blank" rel="noopener" data-type="notes">Notes: NPTEL Engineering Physics I</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="bee" data-semester="sem1" data-tags="electrical circuits basics">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-bee">
+            <h2>Basic Electrical Engineering</h2>
+            <div class="tags">
+              <span class="tag">Sem 1</span>
+              <span class="tag">EE</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite BEE">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-bee" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://nptel.ac.in/courses/108/105/108105053/" target="_blank" rel="noopener" data-type="course">Course: Basic Electrical</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://youtube.com/playlist?list=PL9RcWoqXmzaLTYUdnzKhF4bYug3GjGcEc&si=IToFaOD_cNIz01zi" target="_blank" rel="noopener" data-type="video">Video: Basic Electrical Engineering (Playlist)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF (Common): BEE topics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=3bZzjF6T0gI&list=PL9RcWoqXmzaLTYUdnzKhF4bYug3GjGcEc" target="_blank" rel="noopener" data-type="video">Topic: DC Circuit Basics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=_0U5Ih7nY9w&list=PL9RcWoqXmzaLTYUdnzKhF4bYug3GjGcEc" target="_blank" rel="noopener" data-type="video">Topic: AC Fundamentals</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=HcWcG2bmGqM&list=PL9RcWoqXmzaLTYUdnzKhF4bYug3GjGcEc" target="_blank" rel="noopener" data-type="video">Topic: Transformers & Machines Intro</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://nptel.ac.in/courses/108108076" target="_blank" rel="noopener" data-type="notes">Notes: NPTEL Basic Electrical Technology</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="engg-mech" data-semester="sem1" data-tags="mechanics engineering">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-engg-mech">
+            <h2>Engineering Mechanics</h2>
+            <div class="tags">
+              <span class="tag">Sem 1</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Engineering Mechanics">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-engg-mech" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://nptel.ac.in/courses/112/105/112105268/" target="_blank" rel="noopener" data-type="course">Course: Engineering Mechanics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLrjkTql3jnm9A1s2F1tA9bP3e6v1e3s89" target="_blank" rel="noopener" data-type="video">Topic: Statics (Forces, Moments)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLrjkTql3jnm_L0Wg8pZt3V8t7Mdp0m4oV" target="_blank" rel="noopener" data-type="video">Topic: Dynamics (Kinematics, Kinetics)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="english" data-semester="sem1" data-tags="english communication">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-english">
+            <h2>English / Professional Communication</h2>
+            <div class="tags">
+              <span class="tag">Sem 1</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite English / Professional Communication">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-english" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://nptel.ac.in/courses/109/104/109104051/" target="_blank" rel="noopener" data-type="course">Course: English Communication</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLm_0F6K2V9cnXlJQ8iP6mXcIuP6SXXGdQ" target="_blank" rel="noopener" data-type="video">Topic: Grammar & Professional Communication</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://mrcet.com/downloads/MBA/Professional%20Communication%20Skills.pdf" target="_blank" rel="noopener" data-type="notes">Notes: Professional Communication Skills</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Semester 2 detailed subjects -->
+      <article class="subject" data-subject="maths-2" data-semester="sem2" data-tags="math differential equations complex probability">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-maths-2">
+            <h2>Mathematics II</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+              <span class="tag">Math</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Mathematics II">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-maths-2" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF (Common): Maths II topics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=OET0qwat15o" target="_blank" rel="noopener" data-type="video">Topic: Ordinary Differential Equations (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=LxJ3pXhoVZ8" target="_blank" rel="noopener" data-type="video">Topic: Complex Analysis (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLWpLtDYKhjfoDrzfLHxQCbOxyrxPEW1ZP" target="_blank" rel="noopener" data-type="video">Playlist: Probability (BSV)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://amsslive.files.wordpress.com/2018/07/engineering-mathematics-ii-2009-cuppy.pdf" target="_blank" rel="noopener" data-type="book">Book: Engineering Mathematics II</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="chemistry" data-semester="sem2" data-tags="chemistry">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-chemistry">
+            <h2>Chemistry</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Chemistry">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-chemistry" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.makautwb.ac.in/syllabus/1st%20year%20curriculum%20structure%20for%20B.%20Tech%20course%20in%20Engineering%20%26%20Technology-30.4.2019.pdf" target="_blank" rel="noopener" data-type="reference">Syllabus PDF (Common): Chemistry topics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLF797E961509B4EB5" target="_blank" rel="noopener" data-type="video">Topic: Physical Chemistry Basics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLbMVogVj5nJQf0wu7G3-HPT-2m7_5AJSZ" target="_blank" rel="noopener" data-type="video">Topic: Basic Electronics Chemistry Interface</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.nrtec.in/wp-content/uploads/2022/07/ENGINEERING-CHEMISTRY.pdf" target="_blank" rel="noopener" data-type="notes">Notes: Engineering Chemistry Lecture Notes</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="pps-c" data-semester="sem2" data-tags="programming c pps">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-pps-c">
+            <h2>Programming for Problem Solving (C)</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+              <span class="tag">CS</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite PPS (C)">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-pps-c" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://youtu.be/xND0t1pr3KY?si=1hMWdeVzSc-27l_1" target="_blank" rel="noopener" data-type="video">Bro Code: C Programming Basics (Direct)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLdo5W4Nhv31Z62G2O3Lb0G4cC7x0rS2lX" target="_blank" rel="noopener" data-type="video">Topic: Functions, Arrays, Pointers</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.cimat.mx/ciencia_para_jovenes/bachillerato/libros/%5BKernighan-Ritchie%5DThe_C_Programming_Language.pdf" target="_blank" rel="noopener" data-type="book">Book: The C Programming Language (K&R)</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="basic-electronics" data-semester="sem2" data-tags="electronics basics">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-basic-electronics">
+            <h2>Basic Electronics Engineering</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+              <span class="tag">ECE</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Basic Electronics">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-basic-electronics" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLbMVogVj5nJQf0wu7G3-HPT-2m7_5AJSZ" target="_blank" rel="noopener" data-type="video">Topic: Diodes & Rectifiers</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PL9RcWoqXmzaJ5m8GMX6Yt8d9m3o0l2jvP" target="_blank" rel="noopener" data-type="video">Topic: BJTs & Amplifiers</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://nptel.ac.in/courses/122106025" target="_blank" rel="noopener" data-type="notes">Notes: NPTEL Basic Electronics</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="language-lab" data-semester="sem2" data-tags="english lab">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-language-lab">
+            <h2>Language Lab</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Language Lab">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-language-lab" hidden>
+          <ul class="links">
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLm_0F6K2V9cnb8QKQF_2u8D2wF4rZk4yU" target="_blank" rel="noopener" data-type="video">Topic: Speaking & Listening Practice</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="discrete-math" data-semester="sem2" data-tags="math logic proofs sets">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-discrete-math">
+            <h2>Discrete Mathematics</h2>
+            <div class="tags">
+              <span class="tag">Sem 2</span>
+              <span class="tag">Math</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Discrete Mathematics">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-discrete-math" hidden>
+          <p class="subject-description">Logic, sets, relations, combinatorics, graphs, proof techniques.</p>
+          <ul class="links">
+            <!-- Replace the href with your own links -->
+            <li>
+              <a href="https://www.youtube.com/playlist?list=PLkz1SCf5iB4oC9KxCkG0P9sY0b1-Example" target="_blank" rel="noopener" data-type="video">Video Course: Discrete Math</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://discrete.openmathbooks.org/dmoi3.html" target="_blank" rel="noopener" data-type="book">Book: Discrete Mathematics: An Open Introduction</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.cs.princeton.edu/~rs/AlgsDS07/links.html" target="_blank" rel="noopener" data-type="reference">Reference: Princeton Resources</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="data-structures" data-semester="sem3" data-tags="ds arrays trees graphs sorting">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-data-structures">
+            <h2>Data Structures</h2>
+            <div class="tags">
+              <span class="tag">Sem 3</span>
+              <span class="tag">CS</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Data Structures">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-data-structures" hidden>
+          <p class="subject-description">Arrays, linked lists, stacks, queues, trees, graphs, heaps, hashing.</p>
+          <ul class="links">
+            <li>
+              <a href="https://visualgo.net/en" target="_blank" rel="noopener" data-type="tool">Tool: VisuAlgo</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.geeksforgeeks.org/data-structures/" target="_blank" rel="noopener" data-type="reference">Reference: GeeksforGeeks</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="subject" data-subject="os" data-semester="sem5" data-tags="operating systems processes threads scheduling memory">
+        <header class="subject-header">
+          <button class="subject-toggle" aria-expanded="false" aria-controls="panel-os">
+            <h2>Operating Systems</h2>
+            <div class="tags">
+              <span class="tag">Sem 5</span>
+              <span class="tag">CS</span>
+            </div>
+          </button>
+          <div class="subject-actions">
+            <button class="btn icon favorite-subject" title="Favorite subject" aria-label="Favorite Operating Systems">☆</button>
+          </div>
+        </header>
+        <div class="subject-panel" id="panel-os" hidden>
+          <p class="subject-description">Processes, threads, scheduling, concurrency, memory, file systems.</p>
+          <ul class="links">
+            <li>
+              <a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" rel="noopener" data-type="book">Book: OSTEP</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+            <li>
+              <a href="https://www.udacity.com/course/introduction-to-operating-systems--ud923" target="_blank" rel="noopener" data-type="course">Course: Udacity Intro to OS</a>
+              <button class="btn small save" title="Save to favorites" aria-label="Save link">★</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <dialog id="favoritesModal" class="modal" aria-labelledby="favoritesTitle">
+    <form method="dialog" class="modal-inner">
+      <header class="modal-header">
+        <h3 id="favoritesTitle">Saved Favorites</h3>
+        <button class="btn icon" value="cancel" aria-label="Close">✕</button>
+      </header>
+      <div class="modal-body">
+        <ul id="favoritesList" class="links compact"></ul>
+      </div>
+      <footer class="modal-footer">
+        <button class="btn" id="clearFavorites" type="button">Clear All</button>
+        <button class="btn primary" value="cancel">Close</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <footer class="app-footer container">
+    <div>© <span id="year"></span> Your College Library</div>
+    <div class="footer-links">
+      <a href="#" id="exportJson">Export JSON</a>
+      <a href="#" id="importJson">Import JSON</a>
+      <input type="file" id="importFile" accept="application/json" hidden />
+    </div>
+  </footer>
+
+  <script src="./acadlib.js" defer></script>
+</body>
+</html>
